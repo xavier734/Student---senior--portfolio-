@@ -222,8 +222,15 @@
     /* Hobbies Grid */
     .hobbies-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
+      align-items: start;
+    }
+
+    @media (max-width: 600px) {
+      .hobbies-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     .hobby-card {
@@ -369,7 +376,9 @@
             <h3>Music & Piano</h3>
             <p>I enjoy playing music and practicing tunes using <a href="https://www.musicca.com/piano" target="_blank">Musicca Piano</a>.</p>
           </div>
-          <!-- Cooking -->
+        </div>
+
+        <!-- Cooking -->
         <div class="hobby-card">
           <img src="https://images.contentstack.io/v3/assets/bltcedd8dbd5891265b/blt6074dd30e7601784/68530c8e2be2d27607dafbdd/grill-burgers-hero.jpg?q=70&width=3840&auto=webp" alt="Cooking" class="hobby-image" />
           <div class="hobby-content">
